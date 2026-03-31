@@ -1,0 +1,144 @@
+/* Example CSS for form fields */
+body {
+    background: linear-gradient(150deg, #0f2027 0%, #203a43 50%, #2c5364 100%);
+    color: white;
+    align-items: center;
+    text-align: center;
+    align-content: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at top right, rgba(255, 255, 255, 0.12), transparent 45%);
+    pointer-events: none;
+    z-index: 0;
+}
+
+.img {
+    aspect-ratio: auto;   
+}
+
+form {
+    max-width: 700px;
+    text-align: center;
+    margin: 0px auto;
+}
+
+
+.form-control {
+    /* width: 50%; */
+    color: black;
+    padding: 10px;
+    border: 1px solid #000000;
+    border-radius: 5px;
+    background-color: transparent;
+}
+/* Example CSS for buttons */
+button {
+    padding: 10px 20px;
+    background-color: #d993b4;
+    color: #090105;
+    border: none;
+    border-radius: 5px;
+}
+
+.plotly-chart {
+    width: 100%;
+    height: 400px;
+    margin-top: 20px;
+    /* border: 1px solid #29007c; */
+    border-radius: 5px;
+    background-color: transparent;
+}
+
+.expenses {
+    margin-top: 20px;
+}
+
+.main {
+    margin: 20px auto;
+    max-width: 1200px;
+    padding: 20px;
+    background: linear-gradient(145deg, rgba(255,255,255,0.1), rgba(255,255,255,0));
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,0.2);
+    box-shadow: 0 15px 45px rgba(0,0,0,0.35);
+    backdrop-filter: blur(12px);
+}
+
+.month {
+    margin-bottom: 20px;
+    padding: 14px;
+    border-radius: 14px;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+.month h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+    font-weight: 700;
+    color: #f2f2f2;
+}
+
+
+.month ul {
+    list-style: none;
+    padding: 0;
+}
+
+.month li {
+    margin-bottom: 5px;
+}
+
+.date-range {
+    font-style: italic;
+}
+
+.item-details h2 {
+    font-size: 1.2rem;
+    margin: 0;
+    color: #fffaea;
+}
+
+.item-details .date {
+    font-size: 0.9rem;
+    color: #f5f3ee;
+}
+
+.item-amount h2 {
+    font-size: 1.2rem;
+    margin: 0;
+    color: #ffc107;
+}
+
+.incomee {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 12px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    background: rgba(0, 0, 0, 0.25);
+    border-radius: 8px;
+    margin-bottom: 8px;
+}
+
+.actions button {
+    background-color: #e74c3c;
+    color: #ffffff;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.actions button:hover {
+    background-color: #c0392b;
+}

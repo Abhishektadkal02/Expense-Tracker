@@ -1,0 +1,35 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Home - Finance Manager</title>
+		<link rel="stylesheet" type="text/css" href="{% static 'css/home.css' %}">
+	</head>
+	<body>
+	<div class="home-wrapper">
+		<div class="home-card">
+			<div class="brand-row">
+				<div class="brand-icon"></div> 
+				<div class="brand-text">Expense Tracker</div>
+			</div>
+			<p class="home-tagline">Track spending, manage budget, and plan future goals</p>
+			<div class="home-table-container">
+				<table class="home-table">
+					<tr>
+						<td><a href="{% url 'register' %}">Register</a></td>
+					</tr>
+					<tr>
+						<td><a href="{% url 'login' %}">Login</a></td>
+					</tr>
+				</table>
+			</div>
+			{% if user.is_authenticated %}
+				<p>You are logged in as {{ user.username }}. <a href="{% url 'logout' %}">Logout</a></p>
+			{% endif %}
+		</div>
+	</div>
+
+	</body>
+</html>
