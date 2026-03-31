@@ -21,7 +21,7 @@ from plotly.graph_objs import Bar, Figure
 def home(request):
     # Always show home page, even if logged in.
     # If you want to redirect after login, keep a button on home to go to expenses.
-    return render(request, 'fin_manager/home.html')
+    return render(request, 'fin_manager/index.html')
 
 
 def register(request):
